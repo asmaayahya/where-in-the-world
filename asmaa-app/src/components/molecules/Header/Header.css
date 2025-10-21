@@ -1,0 +1,91 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 0.9rem;
+  background-color: #ffffff;
+  color: #111517;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.dark-button {
+  margin-right: 3rem;
+}
+
+.logo {
+  left: 4rem;
+  position: relative;
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav a {
+  color: #111517;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.header.dark {
+  background-color: #2b3743;
+  color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.header.dark .dark-button {
+  color: #ffffff;
+}
+
+.header.dark .nav a {
+  color: #ffffff;
+}
+
+/* Arrow / Responsive styles */
+@media (max-width: 1024px) {
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .nav a {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+    font-size: 1.1rem;
+    left: 2rem;
+  }
+
+  .nav a {
+    font-size: 0.8rem;
+  }
+
+  .dark-button {
+    margin-right: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 0.8rem;
+    left: 0.5rem;
+  }
+
+  .nav a {
+    font-size: 0.7rem;
+  }
+
+  .dark-button {
+    font-size: 0.8rem;
+    margin-right: 0.2rem;
+  }
+}
